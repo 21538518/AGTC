@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="25d062c8-f761-4ec9-b2f4-3baf306d7023" name="gtc">
+        <fileTransfer rootFolder="/home/smi/zy" accessType="SFTP" host="210.45.212.126" port="8012" sshConfigId="5c0c8845-0ae9-45c5-bd33-95f0c55a1c68" sshConfig="smi@210.45.212.126:8012 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
